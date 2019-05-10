@@ -19,7 +19,7 @@ Projektarbete 10.30-16.00
 10.30-15.00
 Handledning Sandra Ekholm kl 12.00-12.30 
 
-Fredag 9 Maj
+Fredag 10 Maj
 Projektarbete 09.00-12.00
 
 ---
