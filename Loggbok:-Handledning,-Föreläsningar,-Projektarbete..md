@@ -13,17 +13,23 @@ Handledning med Sandra Ekholm 15.30-16.00
 ---
 
 * Tisdag 7 maj 2019 
-projektarbete 10.30-16.00
+Projektarbete 10.30-16.00
 
 * Onsdag 8 maj 
 10.30-15.00
 Handledning Sandra Ekholm kl 12.00-12.30 
 
+Fredag 9 Maj
+Projektarbete 09.00-12.00
+
 ---
 
+* Tisdag 14 Maj
+Projektarbete 10.00-15.00
+
 * Onsdag 15 maj
-föreläsning 10.00-12.00 
-projektarbete 12.00-16.00 
+Föreläsning 10.00-12.00 
+Projektarbete 12.00-16.00 
 
 * Torsdag 16 maj 
 Handledning Sandra Ekholm 12.00-16-00 
