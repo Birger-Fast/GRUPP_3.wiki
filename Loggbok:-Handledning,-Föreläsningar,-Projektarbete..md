@@ -37,3 +37,24 @@ Handledning Sandra Ekholm 12.00-16-00
 * Fredag 17 maj 
 projektarbete 9.00-12.00 
 
+---
+
+* Måndag 20/5 
+Projektarbete 10.30-14.00
+
+* Tisdag 21/5 
+Projektarbete 10.30-14.00
+
+* Torsdag 23/5
+Seminarium 9.00-11.00
+Projektarbete 11.00-13.00
+
+
+
+
+
+OBS OBS:
+Handledning 22/5 - Isabelle jobbar, kan vi be om handledning 21/5 istället?
+Handledning 29/5 - Isabelle jobbar, kan vi be om handledning typ 30/5 istället (dvs deadline-dagen)?
+
+
