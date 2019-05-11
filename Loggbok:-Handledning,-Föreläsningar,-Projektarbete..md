@@ -54,7 +54,9 @@ Projektarbete 11.00-13.00
 
 
 OBS OBS:
+
 Handledning 22/5 - Isabelle jobbar, kan vi be om handledning 21/5 istället?
+
 Handledning 29/5 - Isabelle jobbar, kan vi be om handledning typ 30/5 istället (dvs deadline-dagen)?
 
 
